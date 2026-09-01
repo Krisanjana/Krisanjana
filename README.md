@@ -48,7 +48,7 @@ Here are some ideas to get you started:
 
 **Networking & Infrastructure:**
 
-  <a href="https://github.com/">
+  <a href="https://github.com/Krisanjana">
     <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white">
   </a>
 
