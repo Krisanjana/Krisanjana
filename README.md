@@ -56,7 +56,7 @@ Here are some ideas to get you started:
     <img src="https://img.shields.io/badge/FOLLOW%20ME-000000?style=for-the-badge">
   </a>
   <a href="https://tryhackme.com/p/janakrisan649">
-    <img src=![Cybersecurity](https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=tryhackme&logoColor=white)>
+    <img src=(https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=tryhackme&logoColor=white)>
   </a>
 </div>
 
